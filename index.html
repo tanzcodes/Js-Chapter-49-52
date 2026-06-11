@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 49-52</title>
+   <script src="./style.css"></script>
+</head>
+<body>
+    <h1>Assignment 49-52</h1>
+    <!-- Question 1 -->
+    <section>
+        <h2>Question 1 - Signup Form</h2>
+
+        <form id="signupForm">
+            <input type="text" id="name" placeholder="Enter Name" required>
+
+            <input type="email" id="email" placeholder="Enter Email" required>
+
+            <input type="password" id="password" placeholder="Enter Password" required>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="result"></div>
+    </section>
+
+    <hr>
+
+    <!-- Question 2 -->
+
+    <section>
+        <h2>Question 2 - Read More</h2>
+
+        <p>
+            This mobile phone has amazing features
+            <span id="dots">...</span>
+
+            <span id="more">
+                including 8GB RAM, 256GB Storage,
+                5000mAh battery, fast charging and
+                high quality camera.
+            </span>
+        </p>
+
+        <button onclick="readMore()">Read More</button>
+    </section>
+
+    <hr>
+
+    <!-- Question 3 -->
+
+    <section>
+
+        <h2>Question 3 - Student Record</h2>
+
+        <form id="studentForm">
+
+            <input type="text" id="studentName" placeholder="Student Name" required>
+
+            <input type="number" id="studentAge" placeholder="Age" required>
+
+            <input type="text" id="studentCourse" placeholder="Course" required>
+
+            <button type="submit">Add Student</button>
+
+        </form>
+
+        <table id="studentTable">
+
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Actions</th>
+            </tr>
+
+        </table>
+
+        <div id="editSection">
+
+            <h3>Edit Student</h3>
+
+            <input type="text" id="editName">
+
+            <input type="number" id="editAge">
+
+            <input type="text" id="editCourse">
+
+            <button onclick="updateStudent()">
+                Update
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
